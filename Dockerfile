@@ -38,6 +38,6 @@ RUN chown spring:spring app.jar
 
 USER spring
 
-EXPOSE 8080
+EXPOSE 9090
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
