@@ -1,0 +1,22 @@
+#spring:
+#  application:
+#    name: registration.orchestrator
+#
+#  datasource:
+#    driver-class-name: org.postgresql.Driver
+#
+#  flyway:
+#    enabled: true
+#
+#  config:
+#    import: optional:file:/vau3lt/secrets/application.properties
+#
+#management:
+#  otlp:
+#    metrics:
+#      export:
+#        enabled: false
+
+spring:
+  config:
+    import: optional:file:/vau3lt/secrets/application.properties
